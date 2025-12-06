@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bazaar Kebab House</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: #0f0f0f;
+            color: #eee;
+        }
+        header {
+            background-image: url('https://images.unsplash.com/photo-1606851090163-3cd040b57f18');
+            background-size: cover;
+            background-position: center;
+            padding: 100px 20px;
+            text-align: center;
+            font-size: 56px;
+            font-weight: 900;
+            letter-spacing: 3px;
+            color: #fff;
+            text-shadow: 0 0 15px rgba(0,0,0,0.9);
+        }
+        nav {
+            background: #1a1a1a;
+            padding: 18px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+        nav a {
+            color: #f1f1f1;
+            margin: 0 20px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 20px;
+        }
+        .section {
+            padding: 60px 20px;
+            max-width: 1200px;
+            margin: auto;
+        }
+        .card {
+            background: #1c1c1c;
+            padding: 35px;
+            border-radius: 18px;
+            box-shadow: 0 0 20px rgba(255, 190, 0, 0.15);
+            margin-bottom: 45px;
+        }
+        .menu-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid #333;
+        }
+        .menu-item h3 {
+            margin: 0;
+            font-size: 24px;
+            font-weight: bold;
+            color: #ffdf7e;
+        }
+        .menu-item span {
+            font-size: 20px;
+            color: #ccc;
+        }
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+        .gallery img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+        .staff-card {
+            background: #222;
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+        }
+        .staff-card img {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 10px;
+        }
+        .reviews div {
+            background: #222;
+            padding: 20px;
+            border-radius: 12px;
+            margin-bottom: 15px;
+        }
+        footer {
+            background: #111;
+            text-align: center;
+            padding: 40px;
+            margin-top: 50px;
+            color: #bbb;
+            font-size: 18px;
+            border-top: 1px solid #222;
+        }
+    </style>
+</head>
+<body>
+    <header>Bazaar Kebab House</header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#staff">Our Team</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="section" id="about">
+        <div class="card">
+            <h2>About Us</h2>
+            <p>
+                <strong>Bazaar Kebab House</strong> is one of the most beloved and realistic RP food businesses in Los Santos. 
+                Known for its handcrafted meals, authentic Middle Eastern recipes, and warm family hospitality, our kebab shop has become a staple for locals, tourists, and hungry RP players.
+            </p>
+            <p>
+                What started as a food stand has evolved into a renovated restaurant with a full kitchen, outdoor seating, hand-built grill stations, and a reputation for serving some of the best kebabs in the entire city.
+            </p>
+            <p>
+                We believe in fresh ingredients, slow-marinated meats, and food prepared with care. Every plate tells a story—and every bite feels like home.
+            </p>
+        </div>
+    </div>
+
+    <div class="section" id="menu">
+        <div class="card">
+            <h2>Our Menu</h2>
+
+            <div class="menu-item"><h3>🔥 Classic Beef Kebab</h3><span>$12</span></div>
+            <div class="menu-item"><h3>🍗 Chicken Shawarma Wrap</h3><span>$10</span></div>
+            <div class="menu-item"><h3>🥙 Lamb Kebab Plate</h3><span>$15</span></div>
+            <div class="menu-item"><h3>🍢 Mixed Grill Combo</h3><span>$18</span></div>
+            <div class="menu-item"><h3>🧆 Falafel Box</h3><span>$9</span></div>
+            <div class="menu-item"><h3>🍟 Loaded Kebab Fries</h3><span>$11</span></div>
+
+            <img src="https://images.unsplash.com/photo-1603048297172-c92544798f3a" style="width:100%;border-radius:12px;margin-top:20px;" />
+        </div>
+    </div>
+
+    <div class="section" id="gallery">
+        <div class="card">
+            <h2>Gallery</h2>
+
+            <div class="gallery">
+                <img src="https://images.unsplash.com/photo-1604908177522-0401e9f5f2cb" />
+                <img src="https://images.unsplash.com/photo-1603048297172-c92544798f3a" />
+                <img src="https://images.unsplash.com/photo-1615141982883-2d79fba9ee6b" />
+                <img src="https://images.unsplash.com/photo-1604908554175-3e31e1fb9e31" />
+                <img src="https://images.unsplash.com/photo-1621996346565-42ebc7a3a32b" />
+                <img src="https://images.unsplash.com/photo-1606851090163-3cd040b57f18" />
+            </div>
+        </div>
+    </div>
+
+    <div class="section" id="staff">
+        <div class="card">
+            <h2>Meet Our Team</h2>
+
+            <div class="gallery" style="grid-template-columns: repeat(3, 1fr);">
+                <div class="staff-card">
+                    <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2" />
+                    <h3>Omar Al-Hassan</h3>
+                    <p>Founder & Head Chef</p>
+                </div>
+                <div class="staff-card">
+                    <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e" />
+                    <h3>Lina Al-Hassan</h3>
+                    <p>Manager</p>
+                </div>
+                <div class="staff-card">
+                    <img src="https://images.unsplash.com/photo-1520813792240-56fc4a3765a7" />
+                    <h3>Yousef Karim</h3>
+                    <p>Grill Specialist</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="section" id="reviews">
+        <div class="card">
+            <h2>Customer Reviews</h2>
+            <div class="reviews">
+                <div>⭐⭐⭐⭐⭐ “Best kebab in the entire city. Flavor unmatched.” – Jay R.</div>
+                <div>⭐⭐⭐⭐⭐ “Feels like real life food. RP immersion 10/10.” – Miko</div>
+                <div>⭐⭐⭐⭐ “Fresh, fast, perfect after a long shift!” – Tasha</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="section" id="contact">
+        <div class="card">
+            <h2>Contact Us</h2>
+            <p>📞 Phone (RP): 555-KEBAB</p>
+            <p>📍 Location: Little Seoul, Los Santos</p>
+            <p>🕒 Hours: 11 AM – 3 AM Daily</p>
+            <p>💬 Discord: yourdiscordname</p>
+        </div>
+    </div>
+
+    <footer>© 2025 Bazaar Kebab House — Crafted with Tradition, Flavor & RP Excellence</footer>
+</body>
+</html>
